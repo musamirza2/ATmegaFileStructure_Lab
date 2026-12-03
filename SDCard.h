@@ -18,7 +18,8 @@ typedef enum{sd_no_errors=0,
         sd_card_inactive,
         SPI_error,
         fe_timeout_error,
-        acmd41_timeout_error} sd_card_error_t;
+        acmd41_timeout_error
+} sd_card_error_t;
         
 
 // SD Card types
